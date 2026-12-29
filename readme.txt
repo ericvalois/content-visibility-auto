@@ -1,7 +1,7 @@
 === Content Rendering Performance ===
 Contributors:      bulledev
 Tested up to:      6.6
-Stable tag:        0.1.1
+Stable tag:        0.1.2
 License:           GPL-2.0-or-later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 This utility plugin lets you add the content-visibility CSS property on group blocks.
@@ -29,3 +29,6 @@ directory take precedence. For example, `/assets/screenshot-1.png` would win ove
 
 = 0.1.1 =
 * Labels and descriptions update
+
+= 0.1.2 =
+* Fix the switch, which had no effect on the live site

@@ -51,7 +51,7 @@ class SectionsContentVisibility {
 			return $block_content;
 		}
 
-		if( !isset( $block['attrs']['sectionContentVisibility'] ) || empty( $block['attrs']['sectionContentVisibility'] ) ){
+		if( !isset( $block['attrs']['contentVisibilityAuto'] ) || empty( $block['attrs']['contentVisibilityAuto'] ) ){
 			return $block_content;
 		}
 		
